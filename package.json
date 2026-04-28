@@ -1,0 +1,24 @@
+{
+  "name": "cypress-scaffold-v15",
+  "version": "1.0.0",
+  "description": "Projeto com esqueleto funcional com o Cypress 15x para utilização futura.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brunodanielandrade/cypress-scaffold-v15.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/brunodanielandrade/cypress-scaffold-v15/issues"
+  },
+  "homepage": "https://github.com/brunodanielandrade/cypress-scaffold-v15#readme",
+  "devDependencies": {
+    "cypress": "^15.14.1"
+  }
+}
